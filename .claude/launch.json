@@ -4,8 +4,32 @@
     {
       "name": "ultima-fogata",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["--prefix", "games/ultima-fogata", "run", "dev", "--", "--port", "5173", "--strictPort"],
+      "runtimeArgs": [
+        "--prefix",
+        "games/ultima-fogata",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5173",
+        "--strictPort"
+      ],
       "port": 5173
+    },
+    {
+      "name": "patio-invadido",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "games/patio-invadido",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5174",
+        "--strictPort"
+      ],
+      "port": 5174
     }
   ]
 }
